@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__dev-notes__save_note",
+      "mcp__dev-notes__list_notes",
+      "mcp__dev-notes__read_note"
+    ]
+  }
+}
